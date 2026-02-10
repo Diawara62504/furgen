@@ -1,0 +1,2654 @@
+[
+    {
+        "text": "الٓمٓ",
+        "count": 6,
+        "versets": [
+            {
+                "surah_id": 2,
+                "surah_name": "Al-Baqarah",
+                "verse_id": 1,
+                "text": "الٓمٓ",
+                "translation": "Alif, Lâm, Mim",
+                "full_ref": "2:1"
+            },
+            {
+                "surah_id": 3,
+                "surah_name": "Ali 'Imran",
+                "verse_id": 1,
+                "text": "الٓمٓ",
+                "translation": "Alif, Lâm, Mîm",
+                "full_ref": "3:1"
+            },
+            {
+                "surah_id": 29,
+                "surah_name": "Al-'Ankabut",
+                "verse_id": 1,
+                "text": "الٓمٓ",
+                "translation": "Alif, Lâm, Mîm",
+                "full_ref": "29:1"
+            },
+            {
+                "surah_id": 30,
+                "surah_name": "Ar-Rum",
+                "verse_id": 1,
+                "text": "الٓمٓ",
+                "translation": "Alif, Lâm, Mîm",
+                "full_ref": "30:1"
+            },
+            {
+                "surah_id": 31,
+                "surah_name": "Luqman",
+                "verse_id": 1,
+                "text": "الٓمٓ",
+                "translation": "Alif, Lâm, Mîm",
+                "full_ref": "31:1"
+            },
+            {
+                "surah_id": 32,
+                "surah_name": "As-Sajdah",
+                "verse_id": 1,
+                "text": "الٓمٓ",
+                "translation": "Alif, Lâm, Mîm",
+                "full_ref": "32:1"
+            }
+        ]
+    },
+    {
+        "text": "أُوْلَـٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَـٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 2,
+                "surah_name": "Al-Baqarah",
+                "verse_id": 5,
+                "text": "أُوْلَـٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَـٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+                "translation": "Ceux-là sont sur le bon chemin de leur Seigneur, et ce sont eux qui réussissent (dans cette vie et dans la vie future)",
+                "full_ref": "2:5"
+            },
+            {
+                "surah_id": 31,
+                "surah_name": "Luqman",
+                "verse_id": 5,
+                "text": "أُوْلَـٰٓئِكَ عَلَىٰ هُدٗى مِّن رَّبِّهِمۡۖ وَأُوْلَـٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ",
+                "translation": "Ceux-là sont sur le chemin droit de leur Seigneur et ce sont eux les bienheureux",
+                "full_ref": "31:5"
+            }
+        ]
+    },
+    {
+        "text": "يَٰبَنِيٓ إِسۡرَـٰٓءِيلَ ٱذۡكُرُواْ نِعۡمَتِيَ ٱلَّتِيٓ أَنۡعَمۡتُ عَلَيۡكُمۡ وَأَنِّي فَضَّلۡتُكُمۡ عَلَى ٱلۡعَٰلَمِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 2,
+                "surah_name": "Al-Baqarah",
+                "verse_id": 47,
+                "text": "يَٰبَنِيٓ إِسۡرَـٰٓءِيلَ ٱذۡكُرُواْ نِعۡمَتِيَ ٱلَّتِيٓ أَنۡعَمۡتُ عَلَيۡكُمۡ وَأَنِّي فَضَّلۡتُكُمۡ عَلَى ٱلۡعَٰلَمِينَ",
+                "translation": "O Enfants d'Israël, rappelez-vous Mon bienfait dont Je vous ai comblés, (Rappelez-vous) que Je vous ai préférés à tous les peuples (de l'époque)",
+                "full_ref": "2:47"
+            },
+            {
+                "surah_id": 2,
+                "surah_name": "Al-Baqarah",
+                "verse_id": 122,
+                "text": "يَٰبَنِيٓ إِسۡرَـٰٓءِيلَ ٱذۡكُرُواْ نِعۡمَتِيَ ٱلَّتِيٓ أَنۡعَمۡتُ عَلَيۡكُمۡ وَأَنِّي فَضَّلۡتُكُمۡ عَلَى ٱلۡعَٰلَمِينَ",
+                "translation": "O Enfants d'Israël, rappelez-vous Mon bienfait dont Je vous ai comblés et que Je vous ai favorisés par-dessus le reste du monde (de leur époque)",
+                "full_ref": "2:122"
+            }
+        ]
+    },
+    {
+        "text": "تِلۡكَ أُمَّةٞ قَدۡ خَلَتۡۖ لَهَا مَا كَسَبَتۡ وَلَكُم مَّا كَسَبۡتُمۡۖ وَلَا تُسۡـَٔلُونَ عَمَّا كَانُواْ يَعۡمَلُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 2,
+                "surah_name": "Al-Baqarah",
+                "verse_id": 134,
+                "text": "تِلۡكَ أُمَّةٞ قَدۡ خَلَتۡۖ لَهَا مَا كَسَبَتۡ وَلَكُم مَّا كَسَبۡتُمۡۖ وَلَا تُسۡـَٔلُونَ عَمَّا كَانُواْ يَعۡمَلُونَ",
+                "translation": "Voilà une génération bel et bien révolue. A elle ce qu'elle a acquis, et à vous ce que vous avez acquis. On ne vous demandera pas compte de ce qu'ils faisaient",
+                "full_ref": "2:134"
+            },
+            {
+                "surah_id": 2,
+                "surah_name": "Al-Baqarah",
+                "verse_id": 141,
+                "text": "تِلۡكَ أُمَّةٞ قَدۡ خَلَتۡۖ لَهَا مَا كَسَبَتۡ وَلَكُم مَّا كَسَبۡتُمۡۖ وَلَا تُسۡـَٔلُونَ عَمَّا كَانُواْ يَعۡمَلُونَ",
+                "translation": "Voilà une génération bel et bien révolue. A elle ce qu'elle a acquis, et à vous ce que vous avez acquis. Et on ne vous demandera pas compte de ce qu'ils faisaient",
+                "full_ref": "2:141"
+            }
+        ]
+    },
+    {
+        "text": "خَٰلِدِينَ فِيهَا لَا يُخَفَّفُ عَنۡهُمُ ٱلۡعَذَابُ وَلَا هُمۡ يُنظَرُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 2,
+                "surah_name": "Al-Baqarah",
+                "verse_id": 162,
+                "text": "خَٰلِدِينَ فِيهَا لَا يُخَفَّفُ عَنۡهُمُ ٱلۡعَذَابُ وَلَا هُمۡ يُنظَرُونَ",
+                "translation": "Ils y demeureront éternellement; le châtiment ne leur sera pas allégé, et on ne leur accordera pas de répit",
+                "full_ref": "2:162"
+            },
+            {
+                "surah_id": 3,
+                "surah_name": "Ali 'Imran",
+                "verse_id": 88,
+                "text": "خَٰلِدِينَ فِيهَا لَا يُخَفَّفُ عَنۡهُمُ ٱلۡعَذَابُ وَلَا هُمۡ يُنظَرُونَ",
+                "translation": "Ils y demeureront éternellement. Le châtiment ne leur sera pas allégé, et ils n'auront aucun répit",
+                "full_ref": "3:88"
+            }
+        ]
+    },
+    {
+        "text": "وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَـٰٓئِكَ أَصۡحَٰبُ ٱلۡجَحِيمِ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 5,
+                "surah_name": "Al-Ma'idah",
+                "verse_id": 10,
+                "text": "وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَـٰٓئِكَ أَصۡحَٰبُ ٱلۡجَحِيمِ",
+                "translation": "Quant à ceux qui ne croient pas et traitent de mensonge Nos preuves, ceux-là sont des gens de l'Enfer",
+                "full_ref": "5:10"
+            },
+            {
+                "surah_id": 5,
+                "surah_name": "Al-Ma'idah",
+                "verse_id": 86,
+                "text": "وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَآ أُوْلَـٰٓئِكَ أَصۡحَٰبُ ٱلۡجَحِيمِ",
+                "translation": "Et quant à ceux qui ne croient pas et qui traitent de mensonges Nos versets, ce sont les gens de la Fournaise",
+                "full_ref": "5:86"
+            }
+        ]
+    },
+    {
+        "text": "وَمَا تَأۡتِيهِم مِّنۡ ءَايَةٖ مِّنۡ ءَايَٰتِ رَبِّهِمۡ إِلَّا كَانُواْ عَنۡهَا مُعۡرِضِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 6,
+                "surah_name": "Al-An'am",
+                "verse_id": 4,
+                "text": "وَمَا تَأۡتِيهِم مِّنۡ ءَايَةٖ مِّنۡ ءَايَٰتِ رَبِّهِمۡ إِلَّا كَانُواْ عَنۡهَا مُعۡرِضِينَ",
+                "translation": "Et il ne leur vient aucun des signes d'entre les signes de leur Seigneur, sans qu'ils ne s'en détournent",
+                "full_ref": "6:4"
+            },
+            {
+                "surah_id": 36,
+                "surah_name": "Ya-Sin",
+                "verse_id": 46,
+                "text": "وَمَا تَأۡتِيهِم مِّنۡ ءَايَةٖ مِّنۡ ءَايَٰتِ رَبِّهِمۡ إِلَّا كَانُواْ عَنۡهَا مُعۡرِضِينَ",
+                "translation": "Or, pas une preuve ne leur vient, parmi les preuves de leur Seigneur sans qu'ils ne s'en détournent",
+                "full_ref": "36:46"
+            }
+        ]
+    },
+    {
+        "text": "وَلَقَدِ ٱسۡتُهۡزِئَ بِرُسُلٖ مِّن قَبۡلِكَ فَحَاقَ بِٱلَّذِينَ سَخِرُواْ مِنۡهُم مَّا كَانُواْ بِهِۦ يَسۡتَهۡزِءُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 6,
+                "surah_name": "Al-An'am",
+                "verse_id": 10,
+                "text": "وَلَقَدِ ٱسۡتُهۡزِئَ بِرُسُلٖ مِّن قَبۡلِكَ فَحَاقَ بِٱلَّذِينَ سَخِرُواْ مِنۡهُم مَّا كَانُواْ بِهِۦ يَسۡتَهۡزِءُونَ",
+                "translation": "Certes, on s'est moqué de messagers avant toi, mais ceux qui se sont raillés d'eux, leur propre raillerie les enveloppa",
+                "full_ref": "6:10"
+            },
+            {
+                "surah_id": 21,
+                "surah_name": "Al-Anbya",
+                "verse_id": 41,
+                "text": "وَلَقَدِ ٱسۡتُهۡزِئَ بِرُسُلٖ مِّن قَبۡلِكَ فَحَاقَ بِٱلَّذِينَ سَخِرُواْ مِنۡهُم مَّا كَانُواْ بِهِۦ يَسۡتَهۡزِءُونَ",
+                "translation": "On s'est moqué de messagers venus avant toi. Et ceux qui se sont moqués d'eux, se virent frapper de toutes parts par l'objet même de leurs moqueries",
+                "full_ref": "21:41"
+            }
+        ]
+    },
+    {
+        "text": "قُلۡ إِنِّيٓ أَخَافُ إِنۡ عَصَيۡتُ رَبِّي عَذَابَ يَوۡمٍ عَظِيمٖ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 6,
+                "surah_name": "Al-An'am",
+                "verse_id": 15,
+                "text": "قُلۡ إِنِّيٓ أَخَافُ إِنۡ عَصَيۡتُ رَبِّي عَذَابَ يَوۡمٍ عَظِيمٖ",
+                "translation": "Dis: «Je crains, si je désobéis à mon Seigneur, le châtiment d'un jour redoutable»",
+                "full_ref": "6:15"
+            },
+            {
+                "surah_id": 39,
+                "surah_name": "Az-Zumar",
+                "verse_id": 13,
+                "text": "قُلۡ إِنِّيٓ أَخَافُ إِنۡ عَصَيۡتُ رَبِّي عَذَابَ يَوۡمٍ عَظِيمٖ",
+                "translation": "Dis: «Je crains, si je désobéis à mon Seigneur, le châtiment d'un jour terrible»",
+                "full_ref": "39:13"
+            }
+        ]
+    },
+    {
+        "text": "فَأَخَذَتۡهُمُ ٱلرَّجۡفَةُ فَأَصۡبَحُواْ فِي دَارِهِمۡ جَٰثِمِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 7,
+                "surah_name": "Al-A'raf",
+                "verse_id": 78,
+                "text": "فَأَخَذَتۡهُمُ ٱلرَّجۡفَةُ فَأَصۡبَحُواْ فِي دَارِهِمۡ جَٰثِمِينَ",
+                "translation": "Le cataclysme les saisit; et les voilà étendus gisant dans leurs demeures",
+                "full_ref": "7:78"
+            },
+            {
+                "surah_id": 7,
+                "surah_name": "Al-A'raf",
+                "verse_id": 91,
+                "text": "فَأَخَذَتۡهُمُ ٱلرَّجۡفَةُ فَأَصۡبَحُواْ فِي دَارِهِمۡ جَٰثِمِينَ",
+                "translation": "Alors le tremblement (de terre) les saisit; et les voilà étendus, gisant dans leurs demeures",
+                "full_ref": "7:91"
+            }
+        ]
+    },
+    {
+        "text": "فَأَلۡقَىٰ عَصَاهُ فَإِذَا هِيَ ثُعۡبَانٞ مُّبِينٞ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 7,
+                "surah_name": "Al-A'raf",
+                "verse_id": 107,
+                "text": "فَأَلۡقَىٰ عَصَاهُ فَإِذَا هِيَ ثُعۡبَانٞ مُّبِينٞ",
+                "translation": "Il jeta son bâton et voilà que c'était un serpent évident",
+                "full_ref": "7:107"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 32,
+                "text": "فَأَلۡقَىٰ عَصَاهُ فَإِذَا هِيَ ثُعۡبَانٞ مُّبِينٞ",
+                "translation": "[Moïse] jeta donc son bâton et le voilà devenu un serpent manifeste",
+                "full_ref": "26:32"
+            }
+        ]
+    },
+    {
+        "text": "وَنَزَعَ يَدَهُۥ فَإِذَا هِيَ بَيۡضَآءُ لِلنَّـٰظِرِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 7,
+                "surah_name": "Al-A'raf",
+                "verse_id": 108,
+                "text": "وَنَزَعَ يَدَهُۥ فَإِذَا هِيَ بَيۡضَآءُ لِلنَّـٰظِرِينَ",
+                "translation": "Et il sortit sa main et voilà qu'elle était blanche (éclatante), pour ceux qui regardaient",
+                "full_ref": "7:108"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 33,
+                "text": "وَنَزَعَ يَدَهُۥ فَإِذَا هِيَ بَيۡضَآءُ لِلنَّـٰظِرِينَ",
+                "translation": "Et il tira sa main et voilà qu'elle était blanche (étincelante) à ceux qui regardaient",
+                "full_ref": "26:33"
+            }
+        ]
+    },
+    {
+        "text": "قَالُوٓاْ ءَامَنَّا بِرَبِّ ٱلۡعَٰلَمِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 7,
+                "surah_name": "Al-A'raf",
+                "verse_id": 121,
+                "text": "قَالُوٓاْ ءَامَنَّا بِرَبِّ ٱلۡعَٰلَمِينَ",
+                "translation": "Ils dirent: «Nous croyons au Seigneur de l'Univers",
+                "full_ref": "7:121"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 47,
+                "text": "قَالُوٓاْ ءَامَنَّا بِرَبِّ ٱلۡعَٰلَمِينَ",
+                "translation": "disant: «Nous croyons au Seigneur de l'univers",
+                "full_ref": "26:47"
+            }
+        ]
+    },
+    {
+        "text": "رَبِّ مُوسَىٰ وَهَٰرُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 7,
+                "surah_name": "Al-A'raf",
+                "verse_id": 122,
+                "text": "رَبِّ مُوسَىٰ وَهَٰرُونَ",
+                "translation": "au Seigneur de Moïse et d'Aaron.»",
+                "full_ref": "7:122"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 48,
+                "text": "رَبِّ مُوسَىٰ وَهَٰرُونَ",
+                "translation": "Le Seigneur de Moïse et d'Aaron»",
+                "full_ref": "26:48"
+            }
+        ]
+    },
+    {
+        "text": "وَأُمۡلِي لَهُمۡۚ إِنَّ كَيۡدِي مَتِينٌ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 7,
+                "surah_name": "Al-A'raf",
+                "verse_id": 183,
+                "text": "وَأُمۡلِي لَهُمۡۚ إِنَّ كَيۡدِي مَتِينٌ",
+                "translation": "Et Je leur accorderai un délai, car Mon stratagème est solide",
+                "full_ref": "7:183"
+            },
+            {
+                "surah_id": 68,
+                "surah_name": "Al-Qalam",
+                "verse_id": 45,
+                "text": "وَأُمۡلِي لَهُمۡۚ إِنَّ كَيۡدِي مَتِينٌ",
+                "translation": "Et Je leur accorde un délai, car Mon stratagème est sûr",
+                "full_ref": "68:45"
+            }
+        ]
+    },
+    {
+        "text": "هُوَ ٱلَّذِيٓ أَرۡسَلَ رَسُولَهُۥ بِٱلۡهُدَىٰ وَدِينِ ٱلۡحَقِّ لِيُظۡهِرَهُۥ عَلَى ٱلدِّينِ كُلِّهِۦ وَلَوۡ كَرِهَ ٱلۡمُشۡرِكُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 9,
+                "surah_name": "At-Tawbah",
+                "verse_id": 33,
+                "text": "هُوَ ٱلَّذِيٓ أَرۡسَلَ رَسُولَهُۥ بِٱلۡهُدَىٰ وَدِينِ ٱلۡحَقِّ لِيُظۡهِرَهُۥ عَلَى ٱلدِّينِ كُلِّهِۦ وَلَوۡ كَرِهَ ٱلۡمُشۡرِكُونَ",
+                "translation": "C'est Lui qui a envoyé Son messager avec la bonne direction et la religion de la vérité, afin qu'elle triomphe sur toute autre religion, quelque répulsion qu'en aient les associateurs",
+                "full_ref": "9:33"
+            },
+            {
+                "surah_id": 61,
+                "surah_name": "As-Saf",
+                "verse_id": 9,
+                "text": "هُوَ ٱلَّذِيٓ أَرۡسَلَ رَسُولَهُۥ بِٱلۡهُدَىٰ وَدِينِ ٱلۡحَقِّ لِيُظۡهِرَهُۥ عَلَى ٱلدِّينِ كُلِّهِۦ وَلَوۡ كَرِهَ ٱلۡمُشۡرِكُونَ",
+                "translation": "C'est Lui qui a envoyé Son messager avec la guidée et la Religion de Vérité, pour la placer au-dessus de toute autre religion, en dépit de l'aversion des associateurs",
+                "full_ref": "61:9"
+            }
+        ]
+    },
+    {
+        "text": "يَـٰٓأَيُّهَا ٱلنَّبِيُّ جَٰهِدِ ٱلۡكُفَّارَ وَٱلۡمُنَٰفِقِينَ وَٱغۡلُظۡ عَلَيۡهِمۡۚ وَمَأۡوَىٰهُمۡ جَهَنَّمُۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 9,
+                "surah_name": "At-Tawbah",
+                "verse_id": 73,
+                "text": "يَـٰٓأَيُّهَا ٱلنَّبِيُّ جَٰهِدِ ٱلۡكُفَّارَ وَٱلۡمُنَٰفِقِينَ وَٱغۡلُظۡ عَلَيۡهِمۡۚ وَمَأۡوَىٰهُمۡ جَهَنَّمُۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+                "translation": "O Prophète, lutte contre les mécréants et les hypocrites, et sois rude avec eux; l'Enfer sera leur refuge, et quelle mauvaise destination",
+                "full_ref": "9:73"
+            },
+            {
+                "surah_id": 66,
+                "surah_name": "At-Tahrim",
+                "verse_id": 9,
+                "text": "يَـٰٓأَيُّهَا ٱلنَّبِيُّ جَٰهِدِ ٱلۡكُفَّارَ وَٱلۡمُنَٰفِقِينَ وَٱغۡلُظۡ عَلَيۡهِمۡۚ وَمَأۡوَىٰهُمۡ جَهَنَّمُۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+                "translation": "O Prophète! Mène la lutte contre les mécréants et les hypocrites et sois rude à leur égard. Leur refuge sera l'Enfer, et quelle mauvaise destination",
+                "full_ref": "66:9"
+            }
+        ]
+    },
+    {
+        "text": "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+        "count": 6,
+        "versets": [
+            {
+                "surah_id": 10,
+                "surah_name": "Yunus",
+                "verse_id": 48,
+                "text": "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+                "translation": "Et ils disent «A quand cette promesse, si vous êtes véridiques»",
+                "full_ref": "10:48"
+            },
+            {
+                "surah_id": 21,
+                "surah_name": "Al-Anbya",
+                "verse_id": 38,
+                "text": "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+                "translation": "Et ils disent: «A quand cette promesse si vous êtes véridiques?»",
+                "full_ref": "21:38"
+            },
+            {
+                "surah_id": 27,
+                "surah_name": "An-Naml",
+                "verse_id": 71,
+                "text": "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+                "translation": "Et ils disent: «Pour quand cette promesse si vous êtes véridiques?»",
+                "full_ref": "27:71"
+            },
+            {
+                "surah_id": 34,
+                "surah_name": "Saba",
+                "verse_id": 29,
+                "text": "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+                "translation": "Et ils disent: «A quand cette promesse, si vous êtes véridiques?»",
+                "full_ref": "34:29"
+            },
+            {
+                "surah_id": 36,
+                "surah_name": "Ya-Sin",
+                "verse_id": 48,
+                "text": "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+                "translation": "Et ils disent: «A quand cette promesse si vous êtes véridiques?»",
+                "full_ref": "36:48"
+            },
+            {
+                "surah_id": 67,
+                "surah_name": "Al-Mulk",
+                "verse_id": 25,
+                "text": "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلۡوَعۡدُ إِن كُنتُمۡ صَٰدِقِينَ",
+                "translation": "Et ils disent: «A quand cette promesse si vous êtes véridiques?»",
+                "full_ref": "67:25"
+            }
+        ]
+    },
+    {
+        "text": "وَلَقَدۡ أَرۡسَلۡنَا مُوسَىٰ بِـَٔايَٰتِنَا وَسُلۡطَٰنٖ مُّبِينٍ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 11,
+                "surah_name": "Hud",
+                "verse_id": 96,
+                "text": "وَلَقَدۡ أَرۡسَلۡنَا مُوسَىٰ بِـَٔايَٰتِنَا وَسُلۡطَٰنٖ مُّبِينٍ",
+                "translation": "Et Nous avions envoyé Moïse, avec Nos miracles et une autorité incontestable",
+                "full_ref": "11:96"
+            },
+            {
+                "surah_id": 40,
+                "surah_name": "Ghafir",
+                "verse_id": 23,
+                "text": "وَلَقَدۡ أَرۡسَلۡنَا مُوسَىٰ بِـَٔايَٰتِنَا وَسُلۡطَٰنٖ مُّبِينٍ",
+                "translation": "Nous envoyâmes effectivement Moïse avec Nos signes et une preuve évidente",
+                "full_ref": "40:23"
+            }
+        ]
+    },
+    {
+        "text": "وَلَقَدۡ ءَاتَيۡنَا مُوسَى ٱلۡكِتَٰبَ فَٱخۡتُلِفَ فِيهِۚ وَلَوۡلَا كَلِمَةٞ سَبَقَتۡ مِن رَّبِّكَ لَقُضِيَ بَيۡنَهُمۡۚ وَإِنَّهُمۡ لَفِي شَكّٖ مِّنۡهُ مُرِيبٖ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 11,
+                "surah_name": "Hud",
+                "verse_id": 110,
+                "text": "وَلَقَدۡ ءَاتَيۡنَا مُوسَى ٱلۡكِتَٰبَ فَٱخۡتُلِفَ فِيهِۚ وَلَوۡلَا كَلِمَةٞ سَبَقَتۡ مِن رَّبِّكَ لَقُضِيَ بَيۡنَهُمۡۚ وَإِنَّهُمۡ لَفِي شَكّٖ مِّنۡهُ مُرِيبٖ",
+                "translation": "Et Nous avons déjà donné à Moïse le Livre. Il y eut des divergences à son sujet. S'il n'y avait pas un décret préalable de la part de ton Seigneur, tout aurait été décidé entre eux. Et ils sont, à son sujet pleins d'un doute troublant",
+                "full_ref": "11:110"
+            },
+            {
+                "surah_id": 41,
+                "surah_name": "Fussilat",
+                "verse_id": 45,
+                "text": "وَلَقَدۡ ءَاتَيۡنَا مُوسَى ٱلۡكِتَٰبَ فَٱخۡتُلِفَ فِيهِۚ وَلَوۡلَا كَلِمَةٞ سَبَقَتۡ مِن رَّبِّكَ لَقُضِيَ بَيۡنَهُمۡۚ وَإِنَّهُمۡ لَفِي شَكّٖ مِّنۡهُ مُرِيبٖ",
+                "translation": "Nous avons effectivement donné à Moïse le Livre. Puis, il y eut controverse là-dessus. Et si ce n'était une parole préalable de ton Seigneur, on aurait certainement tranché entre eux. Ils sont vraiment, à son sujet, dans un doute troublant",
+                "full_ref": "41:45"
+            }
+        ]
+    },
+    {
+        "text": "وَمَا ذَٰلِكَ عَلَى ٱللَّهِ بِعَزِيزٖ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 14,
+                "surah_name": "Ibrahim",
+                "verse_id": 20,
+                "text": "وَمَا ذَٰلِكَ عَلَى ٱللَّهِ بِعَزِيزٖ",
+                "translation": "et cela n'est nullement difficile pour Allah",
+                "full_ref": "14:20"
+            },
+            {
+                "surah_id": 35,
+                "surah_name": "Fatir",
+                "verse_id": 17,
+                "text": "وَمَا ذَٰلِكَ عَلَى ٱللَّهِ بِعَزِيزٖ",
+                "translation": "Et cela n'est point difficile pour Allah",
+                "full_ref": "35:17"
+            }
+        ]
+    },
+    {
+        "text": "فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 15,
+                "surah_name": "Al-Hijr",
+                "verse_id": 29,
+                "text": "فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ",
+                "translation": "et dès que Je l'aurai harmonieusement formé et lui aurai insufflé Mon souffle de vie, jetez-vous alors, prosternés devant lui»",
+                "full_ref": "15:29"
+            },
+            {
+                "surah_id": 38,
+                "surah_name": "Sad",
+                "verse_id": 72,
+                "text": "فَإِذَا سَوَّيۡتُهُۥ وَنَفَخۡتُ فِيهِ مِن رُّوحِي فَقَعُواْ لَهُۥ سَٰجِدِينَ",
+                "translation": "Quand Je l'aurai bien formé et lui aurai insufflé de Mon Esprit, jetez-vous devant lui, prosternés»",
+                "full_ref": "38:72"
+            }
+        ]
+    },
+    {
+        "text": "فَسَجَدَ ٱلۡمَلَـٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 15,
+                "surah_name": "Al-Hijr",
+                "verse_id": 30,
+                "text": "فَسَجَدَ ٱلۡمَلَـٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ",
+                "translation": "Alors, les Anges se prosternèrent tous ensemble",
+                "full_ref": "15:30"
+            },
+            {
+                "surah_id": 38,
+                "surah_name": "Sad",
+                "verse_id": 73,
+                "text": "فَسَجَدَ ٱلۡمَلَـٰٓئِكَةُ كُلُّهُمۡ أَجۡمَعُونَ",
+                "translation": "Alors tous les Anges se prosternèrent",
+                "full_ref": "38:73"
+            }
+        ]
+    },
+    {
+        "text": "قَالَ فَٱخۡرُجۡ مِنۡهَا فَإِنَّكَ رَجِيمٞ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 15,
+                "surah_name": "Al-Hijr",
+                "verse_id": 34,
+                "text": "قَالَ فَٱخۡرُجۡ مِنۡهَا فَإِنَّكَ رَجِيمٞ",
+                "translation": "Et [Allah] dit: «Sors de là [du Paradis], car te voilà banni",
+                "full_ref": "15:34"
+            },
+            {
+                "surah_id": 38,
+                "surah_name": "Sad",
+                "verse_id": 77,
+                "text": "قَالَ فَٱخۡرُجۡ مِنۡهَا فَإِنَّكَ رَجِيمٞ",
+                "translation": "(Allah) dit: «Sors d'ici, te voilà banni",
+                "full_ref": "38:77"
+            }
+        ]
+    },
+    {
+        "text": "قَالَ رَبِّ فَأَنظِرۡنِيٓ إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 15,
+                "surah_name": "Al-Hijr",
+                "verse_id": 36,
+                "text": "قَالَ رَبِّ فَأَنظِرۡنِيٓ إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
+                "translation": "Il dit: «O mon Seigneur, donne-moi donc un délai jusqu'au jour où ils (les gens) seront ressuscités»",
+                "full_ref": "15:36"
+            },
+            {
+                "surah_id": 38,
+                "surah_name": "Sad",
+                "verse_id": 79,
+                "text": "قَالَ رَبِّ فَأَنظِرۡنِيٓ إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
+                "translation": "«Seigneur, dit [Iblîs], donne-moi donc un délai, jusqu'au jour où ils seront ressuscités»",
+                "full_ref": "38:79"
+            }
+        ]
+    },
+    {
+        "text": "قَالَ فَإِنَّكَ مِنَ ٱلۡمُنظَرِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 15,
+                "surah_name": "Al-Hijr",
+                "verse_id": 37,
+                "text": "قَالَ فَإِنَّكَ مِنَ ٱلۡمُنظَرِينَ",
+                "translation": "[Allah] dit: «tu es de ceux à qui ce délai est accordé",
+                "full_ref": "15:37"
+            },
+            {
+                "surah_id": 38,
+                "surah_name": "Sad",
+                "verse_id": 80,
+                "text": "قَالَ فَإِنَّكَ مِنَ ٱلۡمُنظَرِينَ",
+                "translation": "(Allah) dit: «Tu es de ceux à qui un délai est accordé",
+                "full_ref": "38:80"
+            }
+        ]
+    },
+    {
+        "text": "إِلَىٰ يَوۡمِ ٱلۡوَقۡتِ ٱلۡمَعۡلُومِ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 15,
+                "surah_name": "Al-Hijr",
+                "verse_id": 38,
+                "text": "إِلَىٰ يَوۡمِ ٱلۡوَقۡتِ ٱلۡمَعۡلُومِ",
+                "translation": "jusqu'au jour de l'instant connu» [d'Allah]",
+                "full_ref": "15:38"
+            },
+            {
+                "surah_id": 38,
+                "surah_name": "Sad",
+                "verse_id": 81,
+                "text": "إِلَىٰ يَوۡمِ ٱلۡوَقۡتِ ٱلۡمَعۡلُومِ",
+                "translation": "jusqu'au jour de l'Instant bien Connu»",
+                "full_ref": "38:81"
+            }
+        ]
+    },
+    {
+        "text": "إِلَّا عِبَادَكَ مِنۡهُمُ ٱلۡمُخۡلَصِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 15,
+                "surah_name": "Al-Hijr",
+                "verse_id": 40,
+                "text": "إِلَّا عِبَادَكَ مِنۡهُمُ ٱلۡمُخۡلَصِينَ",
+                "translation": "à l'exception, parmi eux, de Tes serviteurs élus.»",
+                "full_ref": "15:40"
+            },
+            {
+                "surah_id": 38,
+                "surah_name": "Sad",
+                "verse_id": 83,
+                "text": "إِلَّا عِبَادَكَ مِنۡهُمُ ٱلۡمُخۡلَصِينَ",
+                "translation": "sauf Tes serviteurs élus parmi eux»",
+                "full_ref": "38:83"
+            }
+        ]
+    },
+    {
+        "text": "إِنَّ ٱلۡمُتَّقِينَ فِي جَنَّـٰتٖ وَعُيُونٍ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 15,
+                "surah_name": "Al-Hijr",
+                "verse_id": 45,
+                "text": "إِنَّ ٱلۡمُتَّقِينَ فِي جَنَّـٰتٖ وَعُيُونٍ",
+                "translation": "Certes, les pieux seront dans des jardins avec des sources",
+                "full_ref": "15:45"
+            },
+            {
+                "surah_id": 51,
+                "surah_name": "Adh-Dhariyat",
+                "verse_id": 15,
+                "text": "إِنَّ ٱلۡمُتَّقِينَ فِي جَنَّـٰتٖ وَعُيُونٍ",
+                "translation": "Les pieux seront dans des Jardins et [parmi] des sources",
+                "full_ref": "51:15"
+            }
+        ]
+    },
+    {
+        "text": "قَالُوٓاْ إِنَّآ أُرۡسِلۡنَآ إِلَىٰ قَوۡمٖ مُّجۡرِمِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 15,
+                "surah_name": "Al-Hijr",
+                "verse_id": 58,
+                "text": "قَالُوٓاْ إِنَّآ أُرۡسِلۡنَآ إِلَىٰ قَوۡمٖ مُّجۡرِمِينَ",
+                "translation": "Ils dirent: «En vérité, nous sommes envoyés à des gens criminels",
+                "full_ref": "15:58"
+            },
+            {
+                "surah_id": 51,
+                "surah_name": "Adh-Dhariyat",
+                "verse_id": 32,
+                "text": "قَالُوٓاْ إِنَّآ أُرۡسِلۡنَآ إِلَىٰ قَوۡمٖ مُّجۡرِمِينَ",
+                "translation": "Ils dirent: «Nous avons été envoyés vers des gens criminels",
+                "full_ref": "51:32"
+            }
+        ]
+    },
+    {
+        "text": "ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 16,
+                "surah_name": "An-Nahl",
+                "verse_id": 42,
+                "text": "ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+                "translation": "Eux qui ont enduré et placé leur confiance en leur Seigneur",
+                "full_ref": "16:42"
+            },
+            {
+                "surah_id": 29,
+                "surah_name": "Al-'Ankabut",
+                "verse_id": 59,
+                "text": "ٱلَّذِينَ صَبَرُواْ وَعَلَىٰ رَبِّهِمۡ يَتَوَكَّلُونَ",
+                "translation": "qui endurent, et placent leur confiance en leur Seigneur",
+                "full_ref": "29:59"
+            }
+        ]
+    },
+    {
+        "text": "لِيَكۡفُرُواْ بِمَآ ءَاتَيۡنَٰهُمۡۚ فَتَمَتَّعُواْ فَسَوۡفَ تَعۡلَمُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 16,
+                "surah_name": "An-Nahl",
+                "verse_id": 55,
+                "text": "لِيَكۡفُرُواْ بِمَآ ءَاتَيۡنَٰهُمۡۚ فَتَمَتَّعُواْ فَسَوۡفَ تَعۡلَمُونَ",
+                "translation": "méconnaissant ainsi ce que Nous leur avons donné. Jouissez donc [pour un temps!] Bientôt vous saurez",
+                "full_ref": "16:55"
+            },
+            {
+                "surah_id": 30,
+                "surah_name": "Ar-Rum",
+                "verse_id": 34,
+                "text": "لِيَكۡفُرُواْ بِمَآ ءَاتَيۡنَٰهُمۡۚ فَتَمَتَّعُواْ فَسَوۡفَ تَعۡلَمُونَ",
+                "translation": "en sorte qu'ils deviennent ingrats envers ce que Nous leur avons donné. «Et jouissez donc. Vous saurez bientôt»",
+                "full_ref": "30:34"
+            }
+        ]
+    },
+    {
+        "text": "ثُمَّ أَتۡبَعَ سَبَبًا",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 18,
+                "surah_name": "Al-Kahf",
+                "verse_id": 89,
+                "text": "ثُمَّ أَتۡبَعَ سَبَبًا",
+                "translation": "Puis, il suivit (une autre) voie",
+                "full_ref": "18:89"
+            },
+            {
+                "surah_id": 18,
+                "surah_name": "Al-Kahf",
+                "verse_id": 92,
+                "text": "ثُمَّ أَتۡبَعَ سَبَبًا",
+                "translation": "Puis, il suivit (une autre) voie",
+                "full_ref": "18:92"
+            }
+        ]
+    },
+    {
+        "text": "ٱذۡهَبۡ إِلَىٰ فِرۡعَوۡنَ إِنَّهُۥ طَغَىٰ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 20,
+                "surah_name": "Taha",
+                "verse_id": 24,
+                "text": "ٱذۡهَبۡ إِلَىٰ فِرۡعَوۡنَ إِنَّهُۥ طَغَىٰ",
+                "translation": "Rends-toi auprès de Pharaon car il a outrepassé toute limite",
+                "full_ref": "20:24"
+            },
+            {
+                "surah_id": 79,
+                "surah_name": "An-Nazi'at",
+                "verse_id": 17,
+                "text": "ٱذۡهَبۡ إِلَىٰ فِرۡعَوۡنَ إِنَّهُۥ طَغَىٰ",
+                "translation": "«Va vers Pharaon. Vraiment, il s'est rebellé!»",
+                "full_ref": "79:17"
+            }
+        ]
+    },
+    {
+        "text": "وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 23,
+                "surah_name": "Al-Mu'minun",
+                "verse_id": 5,
+                "text": "وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ",
+                "translation": "et qui préservent leurs sexes [de tout rapport]",
+                "full_ref": "23:5"
+            },
+            {
+                "surah_id": 70,
+                "surah_name": "Al-Ma'arij",
+                "verse_id": 29,
+                "text": "وَٱلَّذِينَ هُمۡ لِفُرُوجِهِمۡ حَٰفِظُونَ",
+                "translation": "et qui se maintiennent dans la chasteté",
+                "full_ref": "70:29"
+            }
+        ]
+    },
+    {
+        "text": "إِلَّا عَلَىٰٓ أَزۡوَٰجِهِمۡ أَوۡ مَا مَلَكَتۡ أَيۡمَٰنُهُمۡ فَإِنَّهُمۡ غَيۡرُ مَلُومِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 23,
+                "surah_name": "Al-Mu'minun",
+                "verse_id": 6,
+                "text": "إِلَّا عَلَىٰٓ أَزۡوَٰجِهِمۡ أَوۡ مَا مَلَكَتۡ أَيۡمَٰنُهُمۡ فَإِنَّهُمۡ غَيۡرُ مَلُومِينَ",
+                "translation": "si ce n'est qu'avec leurs épouses ou les esclaves qu'ils possèdent, car là vraiment, on ne peut les blâmer",
+                "full_ref": "23:6"
+            },
+            {
+                "surah_id": 70,
+                "surah_name": "Al-Ma'arij",
+                "verse_id": 30,
+                "text": "إِلَّا عَلَىٰٓ أَزۡوَٰجِهِمۡ أَوۡ مَا مَلَكَتۡ أَيۡمَٰنُهُمۡ فَإِنَّهُمۡ غَيۡرُ مَلُومِينَ",
+                "translation": "et n'ont de rapports qu'avec leurs épouses ou les esclaves qu'ils possèdent car dans ce cas, ils ne sont pas blâmables",
+                "full_ref": "70:30"
+            }
+        ]
+    },
+    {
+        "text": "فَمَنِ ٱبۡتَغَىٰ وَرَآءَ ذَٰلِكَ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡعَادُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 23,
+                "surah_name": "Al-Mu'minun",
+                "verse_id": 7,
+                "text": "فَمَنِ ٱبۡتَغَىٰ وَرَآءَ ذَٰلِكَ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡعَادُونَ",
+                "translation": "alors que ceux qui cherchent au-delà de ces limites sont des transgresseurs",
+                "full_ref": "23:7"
+            },
+            {
+                "surah_id": 70,
+                "surah_name": "Al-Ma'arij",
+                "verse_id": 31,
+                "text": "فَمَنِ ٱبۡتَغَىٰ وَرَآءَ ذَٰلِكَ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡعَادُونَ",
+                "translation": "mais ceux qui cherchent [leur plaisir] en dehors de cela, sont des transgresseurs",
+                "full_ref": "70:31"
+            }
+        ]
+    },
+    {
+        "text": "وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 23,
+                "surah_name": "Al-Mu'minun",
+                "verse_id": 8,
+                "text": "وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ",
+                "translation": "et qui veillent à la sauvegarde des dépôts confiés à eux et honorent leurs engagements",
+                "full_ref": "23:8"
+            },
+            {
+                "surah_id": 70,
+                "surah_name": "Al-Ma'arij",
+                "verse_id": 32,
+                "text": "وَٱلَّذِينَ هُمۡ لِأَمَٰنَٰتِهِمۡ وَعَهۡدِهِمۡ رَٰعُونَ",
+                "translation": "et qui gardent les dépôts confiés à eux, et respectent leurs engagements scrupuleusement",
+                "full_ref": "70:32"
+            }
+        ]
+    },
+    {
+        "text": "قَالَ رَبِّ ٱنصُرۡنِي بِمَا كَذَّبُونِ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 23,
+                "surah_name": "Al-Mu'minun",
+                "verse_id": 26,
+                "text": "قَالَ رَبِّ ٱنصُرۡنِي بِمَا كَذَّبُونِ",
+                "translation": "Il dit: «Seigneur! Apporte-moi secours parce qu'ils me traitent de menteur»",
+                "full_ref": "23:26"
+            },
+            {
+                "surah_id": 23,
+                "surah_name": "Al-Mu'minun",
+                "verse_id": 39,
+                "text": "قَالَ رَبِّ ٱنصُرۡنِي بِمَا كَذَّبُونِ",
+                "translation": "Il dit: «Seigneur! Apporte-moi secours parce qu'ils me traitent de menteur»",
+                "full_ref": "23:39"
+            }
+        ]
+    },
+    {
+        "text": "طسٓمٓ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 1,
+                "text": "طسٓمٓ",
+                "translation": "T'â, Sîn, Mim",
+                "full_ref": "26:1"
+            },
+            {
+                "surah_id": 28,
+                "surah_name": "Al-Qasas",
+                "verse_id": 1,
+                "text": "طسٓمٓ",
+                "translation": "T'â, Sîn, Mîm",
+                "full_ref": "28:1"
+            }
+        ]
+    },
+    {
+        "text": "تِلۡكَ ءَايَٰتُ ٱلۡكِتَٰبِ ٱلۡمُبِينِ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 2,
+                "text": "تِلۡكَ ءَايَٰتُ ٱلۡكِتَٰبِ ٱلۡمُبِينِ",
+                "translation": "Voici les versets du Livre explicite",
+                "full_ref": "26:2"
+            },
+            {
+                "surah_id": 28,
+                "surah_name": "Al-Qasas",
+                "verse_id": 2,
+                "text": "تِلۡكَ ءَايَٰتُ ٱلۡكِتَٰبِ ٱلۡمُبِينِ",
+                "translation": "Voici les versets du Livre explicite",
+                "full_ref": "28:2"
+            }
+        ]
+    },
+    {
+        "text": "إِنَّ فِي ذَٰلِكَ لَأٓيَةٗۖ وَمَا كَانَ أَكۡثَرُهُم مُّؤۡمِنِينَ",
+        "count": 6,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 8,
+                "text": "إِنَّ فِي ذَٰلِكَ لَأٓيَةٗۖ وَمَا كَانَ أَكۡثَرُهُم مُّؤۡمِنِينَ",
+                "translation": "Voilà bien là une preuve! Et la plupart d'entre eux ne croient pas",
+                "full_ref": "26:8"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 67,
+                "text": "إِنَّ فِي ذَٰلِكَ لَأٓيَةٗۖ وَمَا كَانَ أَكۡثَرُهُم مُّؤۡمِنِينَ",
+                "translation": "Voilà bien là un prodige, mais la plupart d'entre eux ne croient pas",
+                "full_ref": "26:67"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 103,
+                "text": "إِنَّ فِي ذَٰلِكَ لَأٓيَةٗۖ وَمَا كَانَ أَكۡثَرُهُم مُّؤۡمِنِينَ",
+                "translation": "Voilà bien là un signe; cependant, la plupart d'entre eux ne croient pas",
+                "full_ref": "26:103"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 121,
+                "text": "إِنَّ فِي ذَٰلِكَ لَأٓيَةٗۖ وَمَا كَانَ أَكۡثَرُهُم مُّؤۡمِنِينَ",
+                "translation": "Voilà bien là un signe. Cependant, la plupart d'entre eux ne croient pas",
+                "full_ref": "26:121"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 174,
+                "text": "إِنَّ فِي ذَٰلِكَ لَأٓيَةٗۖ وَمَا كَانَ أَكۡثَرُهُم مُّؤۡمِنِينَ",
+                "translation": "Voilà bien là un prodige. Cependant, la plupart d'entre eux ne croient pas",
+                "full_ref": "26:174"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 190,
+                "text": "إِنَّ فِي ذَٰلِكَ لَأٓيَةٗۖ وَمَا كَانَ أَكۡثَرُهُم مُّؤۡمِنِينَ",
+                "translation": "Voilà bien là un prodige. Cependant, la plupart d'entre eux ne croient pas",
+                "full_ref": "26:190"
+            }
+        ]
+    },
+    {
+        "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+        "count": 8,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 9,
+                "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+                "translation": "Et ton Seigneur est en vérité Lui le Tout Puissant, le Très Miséricordieux",
+                "full_ref": "26:9"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 68,
+                "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+                "translation": "Et ton Seigneur, c'est en vérité Lui le Tout Puissant, le Très Miséricordieux",
+                "full_ref": "26:68"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 104,
+                "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+                "translation": "Et ton Seigneur, c'est Lui vraiment le Puissant, le Très Miséricordieux",
+                "full_ref": "26:104"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 122,
+                "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+                "translation": "Et Ton Seigneur, c'est lui vraiment le Puissant, le Très Miséricordieux",
+                "full_ref": "26:122"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 140,
+                "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+                "translation": "Et Ton Seigneur, c'est Lui vraiment le Puissant, le Très Miséricordieux",
+                "full_ref": "26:140"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 159,
+                "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+                "translation": "Et ton Seigneur, c'est en vérité Lui le Tout Puissant, le Très Miséricordieux",
+                "full_ref": "26:159"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 175,
+                "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+                "translation": "Et ton Seigneur, c'est en vérité Lui le Tout Puissant, le Très Miséricordieux",
+                "full_ref": "26:175"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 191,
+                "text": "وَإِنَّ رَبَّكَ لَهُوَ ٱلۡعَزِيزُ ٱلرَّحِيمُ",
+                "translation": "Et ton Seigneur, c'est en vérité Lui le Tout Puissant, le Très Miséricordieux",
+                "full_ref": "26:191"
+            }
+        ]
+    },
+    {
+        "text": "ثُمَّ أَغۡرَقۡنَا ٱلۡأٓخَرِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 66,
+                "text": "ثُمَّ أَغۡرَقۡنَا ٱلۡأٓخَرِينَ",
+                "translation": "ensuite Nous noyâmes les autres",
+                "full_ref": "26:66"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 82,
+                "text": "ثُمَّ أَغۡرَقۡنَا ٱلۡأٓخَرِينَ",
+                "translation": "Ensuite Nous noyâmes les autres",
+                "full_ref": "37:82"
+            }
+        ]
+    },
+    {
+        "text": "إِنِّي لَكُمۡ رَسُولٌ أَمِينٞ",
+        "count": 5,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 107,
+                "text": "إِنِّي لَكُمۡ رَسُولٌ أَمِينٞ",
+                "translation": "Je suis pour vous un messager digne de confiance",
+                "full_ref": "26:107"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 125,
+                "text": "إِنِّي لَكُمۡ رَسُولٌ أَمِينٞ",
+                "translation": "Je suis pour vous un messager digne de confiance",
+                "full_ref": "26:125"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 143,
+                "text": "إِنِّي لَكُمۡ رَسُولٌ أَمِينٞ",
+                "translation": "Je suis pour vous un messager digne de confiance",
+                "full_ref": "26:143"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 162,
+                "text": "إِنِّي لَكُمۡ رَسُولٌ أَمِينٞ",
+                "translation": "Je suis pour vous un messager digne de confiance",
+                "full_ref": "26:162"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 178,
+                "text": "إِنِّي لَكُمۡ رَسُولٌ أَمِينٞ",
+                "translation": "Je suis pour vous un messager digne de confiance",
+                "full_ref": "26:178"
+            }
+        ]
+    },
+    {
+        "text": "فَٱتَّقُواْ ٱللَّهَ وَأَطِيعُونِ",
+        "count": 8,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 108,
+                "text": "فَٱتَّقُواْ ٱللَّهَ وَأَطِيعُونِ",
+                "translation": "Craignez Allah donc et obéissez-moi",
+                "full_ref": "26:108"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 110,
+                "text": "فَٱتَّقُواْ ٱللَّهَ وَأَطِيعُونِ",
+                "translation": "Craignez Allah donc, et obéissez-moi»",
+                "full_ref": "26:110"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 126,
+                "text": "فَٱتَّقُواْ ٱللَّهَ وَأَطِيعُونِ",
+                "translation": "Craignez Allah donc et obéissez-moi",
+                "full_ref": "26:126"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 131,
+                "text": "فَٱتَّقُواْ ٱللَّهَ وَأَطِيعُونِ",
+                "translation": "Craignez Allah donc et obéissez-moi",
+                "full_ref": "26:131"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 144,
+                "text": "فَٱتَّقُواْ ٱللَّهَ وَأَطِيعُونِ",
+                "translation": "Craignez Allah donc et obéissez-moi",
+                "full_ref": "26:144"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 150,
+                "text": "فَٱتَّقُواْ ٱللَّهَ وَأَطِيعُونِ",
+                "translation": "Craignez Allah donc et obéissez-moi",
+                "full_ref": "26:150"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 163,
+                "text": "فَٱتَّقُواْ ٱللَّهَ وَأَطِيعُونِ",
+                "translation": "Craignez Allah donc et obéissez-moi",
+                "full_ref": "26:163"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 179,
+                "text": "فَٱتَّقُواْ ٱللَّهَ وَأَطِيعُونِ",
+                "translation": "Craignez Allah donc et obéissez-moi",
+                "full_ref": "26:179"
+            }
+        ]
+    },
+    {
+        "text": "وَمَآ أَسۡـَٔلُكُمۡ عَلَيۡهِ مِنۡ أَجۡرٍۖ إِنۡ أَجۡرِيَ إِلَّا عَلَىٰ رَبِّ ٱلۡعَٰلَمِينَ",
+        "count": 5,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 109,
+                "text": "وَمَآ أَسۡـَٔلُكُمۡ عَلَيۡهِ مِنۡ أَجۡرٍۖ إِنۡ أَجۡرِيَ إِلَّا عَلَىٰ رَبِّ ٱلۡعَٰلَمِينَ",
+                "translation": "Et je ne vous demande pas de salaire pour cela; mon salaire n'incombe qu'au Seigneur de l'univers",
+                "full_ref": "26:109"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 127,
+                "text": "وَمَآ أَسۡـَٔلُكُمۡ عَلَيۡهِ مِنۡ أَجۡرٍۖ إِنۡ أَجۡرِيَ إِلَّا عَلَىٰ رَبِّ ٱلۡعَٰلَمِينَ",
+                "translation": "Et je ne vous demande pas de salaire pour cela; mon salaire n'incombe qu'au Seigneur de l'univers",
+                "full_ref": "26:127"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 145,
+                "text": "وَمَآ أَسۡـَٔلُكُمۡ عَلَيۡهِ مِنۡ أَجۡرٍۖ إِنۡ أَجۡرِيَ إِلَّا عَلَىٰ رَبِّ ٱلۡعَٰلَمِينَ",
+                "translation": "Je ne vous demande pas de salaire pour cela, mon salaire n'incombe qu'au Seigneur de l'univers",
+                "full_ref": "26:145"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 164,
+                "text": "وَمَآ أَسۡـَٔلُكُمۡ عَلَيۡهِ مِنۡ أَجۡرٍۖ إِنۡ أَجۡرِيَ إِلَّا عَلَىٰ رَبِّ ٱلۡعَٰلَمِينَ",
+                "translation": "Je ne vous demande pas de salaire pour cela; mon salaire n'incombe qu'au Seigneur de l'univers",
+                "full_ref": "26:164"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 180,
+                "text": "وَمَآ أَسۡـَٔلُكُمۡ عَلَيۡهِ مِنۡ أَجۡرٍۖ إِنۡ أَجۡرِيَ إِلَّا عَلَىٰ رَبِّ ٱلۡعَٰلَمِينَ",
+                "translation": "et je ne vous demande pas de salaire pour cela; mon salaire n'incombe qu'au Seigneur de l'univers",
+                "full_ref": "26:180"
+            }
+        ]
+    },
+    {
+        "text": "فِي جَنَّـٰتٖ وَعُيُونٖ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 147,
+                "text": "فِي جَنَّـٰتٖ وَعُيُونٖ",
+                "translation": "Au milieu de jardins, de sources",
+                "full_ref": "26:147"
+            },
+            {
+                "surah_id": 44,
+                "surah_name": "Ad-Dukhan",
+                "verse_id": 52,
+                "text": "فِي جَنَّـٰتٖ وَعُيُونٖ",
+                "translation": "parmi des jardins et des sources",
+                "full_ref": "44:52"
+            }
+        ]
+    },
+    {
+        "text": "قَالُوٓاْ إِنَّمَآ أَنتَ مِنَ ٱلۡمُسَحَّرِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 153,
+                "text": "قَالُوٓاْ إِنَّمَآ أَنتَ مِنَ ٱلۡمُسَحَّرِينَ",
+                "translation": "Ils dirent: «Tu n'es qu'un ensorcelé",
+                "full_ref": "26:153"
+            },
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 185,
+                "text": "قَالُوٓاْ إِنَّمَآ أَنتَ مِنَ ٱلۡمُسَحَّرِينَ",
+                "translation": "Ils dirent: «Tu es certes du nombre des ensorcelés",
+                "full_ref": "26:185"
+            }
+        ]
+    },
+    {
+        "text": "إِلَّا عَجُوزٗا فِي ٱلۡغَٰبِرِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 171,
+                "text": "إِلَّا عَجُوزٗا فِي ٱلۡغَٰبِرِينَ",
+                "translation": "sauf une vieille qui fut parmi les exterminés",
+                "full_ref": "26:171"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 135,
+                "text": "إِلَّا عَجُوزٗا فِي ٱلۡغَٰبِرِينَ",
+                "translation": "sauf une vieille femme qui devait disparaître avec les autres",
+                "full_ref": "37:135"
+            }
+        ]
+    },
+    {
+        "text": "ثُمَّ دَمَّرۡنَا ٱلۡأٓخَرِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 172,
+                "text": "ثُمَّ دَمَّرۡنَا ٱلۡأٓخَرِينَ",
+                "translation": "Puis Nous détruisîmes les autres",
+                "full_ref": "26:172"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 136,
+                "text": "ثُمَّ دَمَّرۡنَا ٱلۡأٓخَرِينَ",
+                "translation": "Et Nous détruisîmes les autres",
+                "full_ref": "37:136"
+            }
+        ]
+    },
+    {
+        "text": "وَأَمۡطَرۡنَا عَلَيۡهِم مَّطَرٗاۖ فَسَآءَ مَطَرُ ٱلۡمُنذَرِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 173,
+                "text": "وَأَمۡطَرۡنَا عَلَيۡهِم مَّطَرٗاۖ فَسَآءَ مَطَرُ ٱلۡمُنذَرِينَ",
+                "translation": "et Nous fîmes pleuvoir sur eux une pluie (de pierres). Et quelle pluie fatale pour ceux qui sont avertis",
+                "full_ref": "26:173"
+            },
+            {
+                "surah_id": 27,
+                "surah_name": "An-Naml",
+                "verse_id": 58,
+                "text": "وَأَمۡطَرۡنَا عَلَيۡهِم مَّطَرٗاۖ فَسَآءَ مَطَرُ ٱلۡمُنذَرِينَ",
+                "translation": "Et Nous fîmes pleuvoir sur eux une pluie (de pierres). Et quelle mauvaise pluie que celle des gens prévenus",
+                "full_ref": "27:58"
+            }
+        ]
+    },
+    {
+        "text": "أَفَبِعَذَابِنَا يَسۡتَعۡجِلُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 26,
+                "surah_name": "Ash-Shu'ara",
+                "verse_id": 204,
+                "text": "أَفَبِعَذَابِنَا يَسۡتَعۡجِلُونَ",
+                "translation": "Est-ce qu'ils cherchent à hâter Notre châtiment",
+                "full_ref": "26:204"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 176,
+                "text": "أَفَبِعَذَابِنَا يَسۡتَعۡجِلُونَ",
+                "translation": "Quoi! est-ce Notre châtiment qu'ils cherchent à hâter",
+                "full_ref": "37:176"
+            }
+        ]
+    },
+    {
+        "text": "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلۡأٓخِرَةِ هُمۡ يُوقِنُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 27,
+                "surah_name": "An-Naml",
+                "verse_id": 3,
+                "text": "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلۡأٓخِرَةِ هُمۡ يُوقِنُونَ",
+                "translation": "qui accomplissent la Salât, acquittent la Zakât et croient avec certitude en l'au-delà",
+                "full_ref": "27:3"
+            },
+            {
+                "surah_id": 31,
+                "surah_name": "Luqman",
+                "verse_id": 4,
+                "text": "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلۡأٓخِرَةِ هُمۡ يُوقِنُونَ",
+                "translation": "qui accomplissent la Salât, acquittent la Zakât et qui croient avec certitude en l'au-delà",
+                "full_ref": "31:4"
+            }
+        ]
+    },
+    {
+        "text": "وَيَوۡمَ يُنَادِيهِمۡ فَيَقُولُ أَيۡنَ شُرَكَآءِيَ ٱلَّذِينَ كُنتُمۡ تَزۡعُمُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 28,
+                "surah_name": "Al-Qasas",
+                "verse_id": 62,
+                "text": "وَيَوۡمَ يُنَادِيهِمۡ فَيَقُولُ أَيۡنَ شُرَكَآءِيَ ٱلَّذِينَ كُنتُمۡ تَزۡعُمُونَ",
+                "translation": "Et le jour où Il les appellera, Il dira: «Où sont ceux que vous prétendiez être Mes associés?»",
+                "full_ref": "28:62"
+            },
+            {
+                "surah_id": 28,
+                "surah_name": "Al-Qasas",
+                "verse_id": 74,
+                "text": "وَيَوۡمَ يُنَادِيهِمۡ فَيَقُولُ أَيۡنَ شُرَكَآءِيَ ٱلَّذِينَ كُنتُمۡ تَزۡعُمُونَ",
+                "translation": "Et le jour où Il les appellera, Il dira: «Où sont ceux que vous prétendiez être Mes associés?»",
+                "full_ref": "28:74"
+            }
+        ]
+    },
+    {
+        "text": "أَوَءَابَآؤُنَا ٱلۡأَوَّلُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 17,
+                "text": "أَوَءَابَآؤُنَا ٱلۡأَوَّلُونَ",
+                "translation": "ainsi que nos premiers ancêtres?»",
+                "full_ref": "37:17"
+            },
+            {
+                "surah_id": 56,
+                "surah_name": "Al-Waqi'ah",
+                "verse_id": 48,
+                "text": "أَوَءَابَآؤُنَا ٱلۡأَوَّلُونَ",
+                "translation": "ainsi que nos anciens ancêtres?..»",
+                "full_ref": "56:48"
+            }
+        ]
+    },
+    {
+        "text": "وَأَقۡبَلَ بَعۡضُهُمۡ عَلَىٰ بَعۡضٖ يَتَسَآءَلُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 27,
+                "text": "وَأَقۡبَلَ بَعۡضُهُمۡ عَلَىٰ بَعۡضٖ يَتَسَآءَلُونَ",
+                "translation": "et les uns se tourneront vers les autres s'interrogeant mutuellement",
+                "full_ref": "37:27"
+            },
+            {
+                "surah_id": 52,
+                "surah_name": "At-Tur",
+                "verse_id": 25,
+                "text": "وَأَقۡبَلَ بَعۡضُهُمۡ عَلَىٰ بَعۡضٖ يَتَسَآءَلُونَ",
+                "translation": "Et ils se tourneront les uns vers les autres s'interrogeant",
+                "full_ref": "52:25"
+            }
+        ]
+    },
+    {
+        "text": "إِلَّا عِبَادَ ٱللَّهِ ٱلۡمُخۡلَصِينَ",
+        "count": 4,
+        "versets": [
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 40,
+                "text": "إِلَّا عِبَادَ ٱللَّهِ ٱلۡمُخۡلَصِينَ",
+                "translation": "sauf les serviteurs élus d'Allah",
+                "full_ref": "37:40"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 74,
+                "text": "إِلَّا عِبَادَ ٱللَّهِ ٱلۡمُخۡلَصِينَ",
+                "translation": "Exception faite des élus, parmi les serviteurs d'Allah",
+                "full_ref": "37:74"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 128,
+                "text": "إِلَّا عِبَادَ ٱللَّهِ ٱلۡمُخۡلَصِينَ",
+                "translation": "Exception faite des serviteurs élus d'Allah",
+                "full_ref": "37:128"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 160,
+                "text": "إِلَّا عِبَادَ ٱللَّهِ ٱلۡمُخۡلَصِينَ",
+                "translation": "Exception faite des serviteurs élus d'Allah",
+                "full_ref": "37:160"
+            }
+        ]
+    },
+    {
+        "text": "فِي جَنَّـٰتِ ٱلنَّعِيمِ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 43,
+                "text": "فِي جَنَّـٰتِ ٱلنَّعِيمِ",
+                "translation": "dans les Jardins du délice",
+                "full_ref": "37:43"
+            },
+            {
+                "surah_id": 56,
+                "surah_name": "Al-Waqi'ah",
+                "verse_id": 12,
+                "text": "فِي جَنَّـٰتِ ٱلنَّعِيمِ",
+                "translation": "dans les Jardins des délices",
+                "full_ref": "56:12"
+            }
+        ]
+    },
+    {
+        "text": "وَتَرَكۡنَا عَلَيۡهِ فِي ٱلۡأٓخِرِينَ",
+        "count": 3,
+        "versets": [
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 78,
+                "text": "وَتَرَكۡنَا عَلَيۡهِ فِي ٱلۡأٓخِرِينَ",
+                "translation": "et Nous avons perpétué son souvenir dans la postérité",
+                "full_ref": "37:78"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 108,
+                "text": "وَتَرَكۡنَا عَلَيۡهِ فِي ٱلۡأٓخِرِينَ",
+                "translation": "Et Nous perpétuâmes son renom dans la postérité",
+                "full_ref": "37:108"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 129,
+                "text": "وَتَرَكۡنَا عَلَيۡهِ فِي ٱلۡأٓخِرِينَ",
+                "translation": "Et Nous perpétuâmes son renom dans la postérité",
+                "full_ref": "37:129"
+            }
+        ]
+    },
+    {
+        "text": "إِنَّا كَذَٰلِكَ نَجۡزِي ٱلۡمُحۡسِنِينَ",
+        "count": 4,
+        "versets": [
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 80,
+                "text": "إِنَّا كَذَٰلِكَ نَجۡزِي ٱلۡمُحۡسِنِينَ",
+                "translation": "Ainsi récompensons-Nous les bienfaisants",
+                "full_ref": "37:80"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 121,
+                "text": "إِنَّا كَذَٰلِكَ نَجۡزِي ٱلۡمُحۡسِنِينَ",
+                "translation": "Ainsi récompensons-Nous les bienfaisants",
+                "full_ref": "37:121"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 131,
+                "text": "إِنَّا كَذَٰلِكَ نَجۡزِي ٱلۡمُحۡسِنِينَ",
+                "translation": "Ainsi récompensons-Nous les bienfaisants",
+                "full_ref": "37:131"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 44,
+                "text": "إِنَّا كَذَٰلِكَ نَجۡزِي ٱلۡمُحۡسِنِينَ",
+                "translation": "C'est ainsi que Nous récompensons les bienfaisants",
+                "full_ref": "77:44"
+            }
+        ]
+    },
+    {
+        "text": "إِنَّهُۥ مِنۡ عِبَادِنَا ٱلۡمُؤۡمِنِينَ",
+        "count": 3,
+        "versets": [
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 81,
+                "text": "إِنَّهُۥ مِنۡ عِبَادِنَا ٱلۡمُؤۡمِنِينَ",
+                "translation": "Il était, certes, un de Nos serviteurs croyants",
+                "full_ref": "37:81"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 111,
+                "text": "إِنَّهُۥ مِنۡ عِبَادِنَا ٱلۡمُؤۡمِنِينَ",
+                "translation": "car il était de Nos serviteurs croyants",
+                "full_ref": "37:111"
+            },
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 132,
+                "text": "إِنَّهُۥ مِنۡ عِبَادِنَا ٱلۡمُؤۡمِنِينَ",
+                "translation": "car il était du nombre de Nos serviteurs croyants",
+                "full_ref": "37:132"
+            }
+        ]
+    },
+    {
+        "text": "مَا لَكُمۡ كَيۡفَ تَحۡكُمُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 37,
+                "surah_name": "As-Saffat",
+                "verse_id": 154,
+                "text": "مَا لَكُمۡ كَيۡفَ تَحۡكُمُونَ",
+                "translation": "Qu'avez-vous donc à juger ainsi",
+                "full_ref": "37:154"
+            },
+            {
+                "surah_id": 68,
+                "surah_name": "Al-Qalam",
+                "verse_id": 36,
+                "text": "مَا لَكُمۡ كَيۡفَ تَحۡكُمُونَ",
+                "translation": "Qu'avez-vous? Comment jugez-vous",
+                "full_ref": "68:36"
+            }
+        ]
+    },
+    {
+        "text": "إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 38,
+                "surah_name": "Sad",
+                "verse_id": 87,
+                "text": "إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+                "translation": "Ceci [le Coran] n'est qu'un rappel à l'univers",
+                "full_ref": "38:87"
+            },
+            {
+                "surah_id": 81,
+                "surah_name": "At-Takwir",
+                "verse_id": 27,
+                "text": "إِنۡ هُوَ إِلَّا ذِكۡرٞ لِّلۡعَٰلَمِينَ",
+                "translation": "Ceci n'est qu'un rappel pour l'univers",
+                "full_ref": "81:27"
+            }
+        ]
+    },
+    {
+        "text": "تَنزِيلُ ٱلۡكِتَٰبِ مِنَ ٱللَّهِ ٱلۡعَزِيزِ ٱلۡحَكِيمِ",
+        "count": 3,
+        "versets": [
+            {
+                "surah_id": 39,
+                "surah_name": "Az-Zumar",
+                "verse_id": 1,
+                "text": "تَنزِيلُ ٱلۡكِتَٰبِ مِنَ ٱللَّهِ ٱلۡعَزِيزِ ٱلۡحَكِيمِ",
+                "translation": "La révélation du Livre vient d'Allah, le Puissant, le Sage",
+                "full_ref": "39:1"
+            },
+            {
+                "surah_id": 45,
+                "surah_name": "Al-Jathiyah",
+                "verse_id": 2,
+                "text": "تَنزِيلُ ٱلۡكِتَٰبِ مِنَ ٱللَّهِ ٱلۡعَزِيزِ ٱلۡحَكِيمِ",
+                "translation": "La révélation du Livre émane d'Allah, le Puissant, le Sage",
+                "full_ref": "45:2"
+            },
+            {
+                "surah_id": 46,
+                "surah_name": "Al-Ahqaf",
+                "verse_id": 2,
+                "text": "تَنزِيلُ ٱلۡكِتَٰبِ مِنَ ٱللَّهِ ٱلۡعَزِيزِ ٱلۡحَكِيمِ",
+                "translation": "La révélation du Livre émane d'Allah, le Puissant, le Sage",
+                "full_ref": "46:2"
+            }
+        ]
+    },
+    {
+        "text": "حمٓ",
+        "count": 7,
+        "versets": [
+            {
+                "surah_id": 40,
+                "surah_name": "Ghafir",
+                "verse_id": 1,
+                "text": "حمٓ",
+                "translation": "H'â, Mîm",
+                "full_ref": "40:1"
+            },
+            {
+                "surah_id": 41,
+                "surah_name": "Fussilat",
+                "verse_id": 1,
+                "text": "حمٓ",
+                "translation": "H'â, Mîm",
+                "full_ref": "41:1"
+            },
+            {
+                "surah_id": 42,
+                "surah_name": "Ash-Shuraa",
+                "verse_id": 1,
+                "text": "حمٓ",
+                "translation": "H'â, Mîm",
+                "full_ref": "42:1"
+            },
+            {
+                "surah_id": 43,
+                "surah_name": "Az-Zukhruf",
+                "verse_id": 1,
+                "text": "حمٓ",
+                "translation": "H'â, Mîm",
+                "full_ref": "43:1"
+            },
+            {
+                "surah_id": 44,
+                "surah_name": "Ad-Dukhan",
+                "verse_id": 1,
+                "text": "حمٓ",
+                "translation": "H'â, Mîm",
+                "full_ref": "44:1"
+            },
+            {
+                "surah_id": 45,
+                "surah_name": "Al-Jathiyah",
+                "verse_id": 1,
+                "text": "حمٓ",
+                "translation": "H'â, Mîm",
+                "full_ref": "45:1"
+            },
+            {
+                "surah_id": 46,
+                "surah_name": "Al-Ahqaf",
+                "verse_id": 1,
+                "text": "حمٓ",
+                "translation": "H'â, Mîm",
+                "full_ref": "46:1"
+            }
+        ]
+    },
+    {
+        "text": "وَٱلۡكِتَٰبِ ٱلۡمُبِينِ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 43,
+                "surah_name": "Az-Zukhruf",
+                "verse_id": 2,
+                "text": "وَٱلۡكِتَٰبِ ٱلۡمُبِينِ",
+                "translation": "Par le Livre explicite",
+                "full_ref": "43:2"
+            },
+            {
+                "surah_id": 44,
+                "surah_name": "Ad-Dukhan",
+                "verse_id": 2,
+                "text": "وَٱلۡكِتَٰبِ ٱلۡمُبِينِ",
+                "translation": "Par le Livre (le Coran) explicite",
+                "full_ref": "44:2"
+            }
+        ]
+    },
+    {
+        "text": "فَذَرۡهُمۡ يَخُوضُواْ وَيَلۡعَبُواْ حَتَّىٰ يُلَٰقُواْ يَوۡمَهُمُ ٱلَّذِي يُوعَدُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 43,
+                "surah_name": "Az-Zukhruf",
+                "verse_id": 83,
+                "text": "فَذَرۡهُمۡ يَخُوضُواْ وَيَلۡعَبُواْ حَتَّىٰ يُلَٰقُواْ يَوۡمَهُمُ ٱلَّذِي يُوعَدُونَ",
+                "translation": "Laisse-les donc s'enfoncer dans leur fausseté et s'amuser jusqu'à ce qu'ils rencontrent le jour qui leur est promis",
+                "full_ref": "43:83"
+            },
+            {
+                "surah_id": 70,
+                "surah_name": "Al-Ma'arij",
+                "verse_id": 42,
+                "text": "فَذَرۡهُمۡ يَخُوضُواْ وَيَلۡعَبُواْ حَتَّىٰ يُلَٰقُواْ يَوۡمَهُمُ ٱلَّذِي يُوعَدُونَ",
+                "translation": "Laisse-les donc s'enfoncer (dans leur mécréance) et se divertir jusqu'à ce qu'ils rencontrent leur jour dont on les menaçait",
+                "full_ref": "70:42"
+            }
+        ]
+    },
+    {
+        "text": "كُلُواْ وَٱشۡرَبُواْ هَنِيٓـَٔۢا بِمَا كُنتُمۡ تَعۡمَلُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 52,
+                "surah_name": "At-Tur",
+                "verse_id": 19,
+                "text": "كُلُواْ وَٱشۡرَبُواْ هَنِيٓـَٔۢا بِمَا كُنتُمۡ تَعۡمَلُونَ",
+                "translation": "«En récompense de ce que vous faisiez, mangez et buvez en toute sérénité",
+                "full_ref": "52:19"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 43,
+                "text": "كُلُواْ وَٱشۡرَبُواْ هَنِيٓـَٔۢا بِمَا كُنتُمۡ تَعۡمَلُونَ",
+                "translation": "«Mangez et buvez agréablement, pour ce que vous faisiez»",
+                "full_ref": "77:43"
+            }
+        ]
+    },
+    {
+        "text": "أَمۡ تَسۡـَٔلُهُمۡ أَجۡرٗا فَهُم مِّن مَّغۡرَمٖ مُّثۡقَلُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 52,
+                "surah_name": "At-Tur",
+                "verse_id": 40,
+                "text": "أَمۡ تَسۡـَٔلُهُمۡ أَجۡرٗا فَهُم مِّن مَّغۡرَمٖ مُّثۡقَلُونَ",
+                "translation": "Ou leur demandes-tu un salaire, de sorte qu'ils soient grevés d'une lourde dette",
+                "full_ref": "52:40"
+            },
+            {
+                "surah_id": 68,
+                "surah_name": "Al-Qalam",
+                "verse_id": 46,
+                "text": "أَمۡ تَسۡـَٔلُهُمۡ أَجۡرٗا فَهُم مِّن مَّغۡرَمٖ مُّثۡقَلُونَ",
+                "translation": "Ou bien est-ce que tu leur demandes un salaire, les accablant ainsi d'une lourde dette",
+                "full_ref": "68:46"
+            }
+        ]
+    },
+    {
+        "text": "أَمۡ عِندَهُمُ ٱلۡغَيۡبُ فَهُمۡ يَكۡتُبُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 52,
+                "surah_name": "At-Tur",
+                "verse_id": 41,
+                "text": "أَمۡ عِندَهُمُ ٱلۡغَيۡبُ فَهُمۡ يَكۡتُبُونَ",
+                "translation": "Ou bien détiennent-ils l'Inconnaissable pour le mentionner par écrit",
+                "full_ref": "52:41"
+            },
+            {
+                "surah_id": 68,
+                "surah_name": "Al-Qalam",
+                "verse_id": 47,
+                "text": "أَمۡ عِندَهُمُ ٱلۡغَيۡبُ فَهُمۡ يَكۡتُبُونَ",
+                "translation": "Ou savent-ils l'Inconnaissable et c'est de là qu'ils écrivent [leurs mensonges]",
+                "full_ref": "68:47"
+            }
+        ]
+    },
+    {
+        "text": "فَكَيۡفَ كَانَ عَذَابِي وَنُذُرِ",
+        "count": 3,
+        "versets": [
+            {
+                "surah_id": 54,
+                "surah_name": "Al-Qamar",
+                "verse_id": 16,
+                "text": "فَكَيۡفَ كَانَ عَذَابِي وَنُذُرِ",
+                "translation": "Comment furent Mon châtiment et Mes avertissements",
+                "full_ref": "54:16"
+            },
+            {
+                "surah_id": 54,
+                "surah_name": "Al-Qamar",
+                "verse_id": 21,
+                "text": "فَكَيۡفَ كَانَ عَذَابِي وَنُذُرِ",
+                "translation": "Comment furent Mon châtiment et Mes avertissements",
+                "full_ref": "54:21"
+            },
+            {
+                "surah_id": 54,
+                "surah_name": "Al-Qamar",
+                "verse_id": 30,
+                "text": "فَكَيۡفَ كَانَ عَذَابِي وَنُذُرِ",
+                "translation": "Comment furent donc Mon châtiment et Mes avertissements",
+                "full_ref": "54:30"
+            }
+        ]
+    },
+    {
+        "text": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+        "count": 4,
+        "versets": [
+            {
+                "surah_id": 54,
+                "surah_name": "Al-Qamar",
+                "verse_id": 17,
+                "text": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+                "translation": "En effet, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir",
+                "full_ref": "54:17"
+            },
+            {
+                "surah_id": 54,
+                "surah_name": "Al-Qamar",
+                "verse_id": 22,
+                "text": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+                "translation": "En effet, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir",
+                "full_ref": "54:22"
+            },
+            {
+                "surah_id": 54,
+                "surah_name": "Al-Qamar",
+                "verse_id": 32,
+                "text": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+                "translation": "Et vraiment, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir",
+                "full_ref": "54:32"
+            },
+            {
+                "surah_id": 54,
+                "surah_name": "Al-Qamar",
+                "verse_id": 40,
+                "text": "وَلَقَدۡ يَسَّرۡنَا ٱلۡقُرۡءَانَ لِلذِّكۡرِ فَهَلۡ مِن مُّدَّكِرٖ",
+                "translation": "Et vraiment, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir",
+                "full_ref": "54:40"
+            }
+        ]
+    },
+    {
+        "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+        "count": 31,
+        "versets": [
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 13,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:13"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 16,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:16"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 18,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:18"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 21,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:21"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 23,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:23"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 25,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:25"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 28,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:28"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 30,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:30"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 32,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:32"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 34,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:34"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 36,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:36"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 38,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:38"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 40,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:40"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 42,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:42"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 45,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:45"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 47,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:47"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 49,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:49"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 51,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:51"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 53,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:53"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 55,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:55"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 57,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:57"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 59,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:59"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 61,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:61"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 63,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:63"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 65,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:65"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 67,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:67"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 69,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:69"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 71,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:71"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 73,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:73"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 75,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:75"
+            },
+            {
+                "surah_id": 55,
+                "surah_name": "Ar-Rahman",
+                "verse_id": 77,
+                "text": "فَبِأَيِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+                "translation": "Lequel donc des bienfaits de votre Seigneur nierez-vous",
+                "full_ref": "55:77"
+            }
+        ]
+    },
+    {
+        "text": "ثُلَّةٞ مِّنَ ٱلۡأَوَّلِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 56,
+                "surah_name": "Al-Waqi'ah",
+                "verse_id": 13,
+                "text": "ثُلَّةٞ مِّنَ ٱلۡأَوَّلِينَ",
+                "translation": "une multitude d'élus parmi les premières [générations]",
+                "full_ref": "56:13"
+            },
+            {
+                "surah_id": 56,
+                "surah_name": "Al-Waqi'ah",
+                "verse_id": 39,
+                "text": "ثُلَّةٞ مِّنَ ٱلۡأَوَّلِينَ",
+                "translation": "une multitude d'élus parmi les premières [générations]",
+                "full_ref": "56:39"
+            }
+        ]
+    },
+    {
+        "text": "بَلۡ نَحۡنُ مَحۡرُومُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 56,
+                "surah_name": "Al-Waqi'ah",
+                "verse_id": 67,
+                "text": "بَلۡ نَحۡنُ مَحۡرُومُونَ",
+                "translation": "ou plutôt, exposés aux privations»",
+                "full_ref": "56:67"
+            },
+            {
+                "surah_id": 68,
+                "surah_name": "Al-Qalam",
+                "verse_id": 27,
+                "text": "بَلۡ نَحۡنُ مَحۡرُومُونَ",
+                "translation": "Ou plutôt nous sommes frustrés»",
+                "full_ref": "68:27"
+            }
+        ]
+    },
+    {
+        "text": "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+        "count": 3,
+        "versets": [
+            {
+                "surah_id": 56,
+                "surah_name": "Al-Waqi'ah",
+                "verse_id": 74,
+                "text": "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+                "translation": "Glorifie donc le nom de ton Seigneur, le Très Grand",
+                "full_ref": "56:74"
+            },
+            {
+                "surah_id": 56,
+                "surah_name": "Al-Waqi'ah",
+                "verse_id": 96,
+                "text": "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+                "translation": "Glorifie donc le nom de ton Seigneur, le Très Grand",
+                "full_ref": "56:96"
+            },
+            {
+                "surah_id": 69,
+                "surah_name": "Al-Haqqah",
+                "verse_id": 52,
+                "text": "فَسَبِّحۡ بِٱسۡمِ رَبِّكَ ٱلۡعَظِيمِ",
+                "translation": "Glorifie donc le nom de ton Seigneur, le Très Grand",
+                "full_ref": "69:52"
+            }
+        ]
+    },
+    {
+        "text": "تَنزِيلٞ مِّن رَّبِّ ٱلۡعَٰلَمِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 56,
+                "surah_name": "Al-Waqi'ah",
+                "verse_id": 80,
+                "text": "تَنزِيلٞ مِّن رَّبِّ ٱلۡعَٰلَمِينَ",
+                "translation": "C'est une révélation de la part du Seigneur de l'Univers",
+                "full_ref": "56:80"
+            },
+            {
+                "surah_id": 69,
+                "surah_name": "Al-Haqqah",
+                "verse_id": 43,
+                "text": "تَنزِيلٞ مِّن رَّبِّ ٱلۡعَٰلَمِينَ",
+                "translation": "C'est une révélation du Seigneur de l'Univers",
+                "full_ref": "69:43"
+            }
+        ]
+    },
+    {
+        "text": "سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 59,
+                "surah_name": "Al-Hashr",
+                "verse_id": 1,
+                "text": "سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+                "translation": "Ce qui est dans les cieux et ce qui est sur la terre glorifient Allah, et Il est le Puissant, le Sage",
+                "full_ref": "59:1"
+            },
+            {
+                "surah_id": 61,
+                "surah_name": "As-Saf",
+                "verse_id": 1,
+                "text": "سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+                "translation": "Ce qui est dans les cieux et ce qui est sur la terre glorifient Allah, et Il est le Puissant, le Sage",
+                "full_ref": "61:1"
+            }
+        ]
+    },
+    {
+        "text": "إِذَا تُتۡلَىٰ عَلَيۡهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلۡأَوَّلِينَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 68,
+                "surah_name": "Al-Qalam",
+                "verse_id": 15,
+                "text": "إِذَا تُتۡلَىٰ عَلَيۡهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلۡأَوَّلِينَ",
+                "translation": "Quand Nos versets lui sont récités, il dit: «Des contes d'anciens»",
+                "full_ref": "68:15"
+            },
+            {
+                "surah_id": 83,
+                "surah_name": "Al-Mutaffifin",
+                "verse_id": 13,
+                "text": "إِذَا تُتۡلَىٰ عَلَيۡهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلۡأَوَّلِينَ",
+                "translation": "qui, lorsque Nos versets lui sont récités, dit: «[Ce sont] des contes d'anciens!»",
+                "full_ref": "83:13"
+            }
+        ]
+    },
+    {
+        "text": "فَهُوَ فِي عِيشَةٖ رَّاضِيَةٖ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 69,
+                "surah_name": "Al-Haqqah",
+                "verse_id": 21,
+                "text": "فَهُوَ فِي عِيشَةٖ رَّاضِيَةٖ",
+                "translation": "Il jouira d'une vie agréable",
+                "full_ref": "69:21"
+            },
+            {
+                "surah_id": 101,
+                "surah_name": "Al-Qari'ah",
+                "verse_id": 7,
+                "text": "فَهُوَ فِي عِيشَةٖ رَّاضِيَةٖ",
+                "translation": "il sera dans une vie agréable",
+                "full_ref": "101:7"
+            }
+        ]
+    },
+    {
+        "text": "فِي جَنَّةٍ عَالِيَةٖ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 69,
+                "surah_name": "Al-Haqqah",
+                "verse_id": 22,
+                "text": "فِي جَنَّةٍ عَالِيَةٖ",
+                "translation": "dans un Jardin haut placé",
+                "full_ref": "69:22"
+            },
+            {
+                "surah_id": 88,
+                "surah_name": "Al-Ghashiyah",
+                "verse_id": 10,
+                "text": "فِي جَنَّةٍ عَالِيَةٖ",
+                "translation": "dans un haut Jardin",
+                "full_ref": "88:10"
+            }
+        ]
+    },
+    {
+        "text": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 69,
+                "surah_name": "Al-Haqqah",
+                "verse_id": 34,
+                "text": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ",
+                "translation": "et n'incitait pas à nourrir le pauvre",
+                "full_ref": "69:34"
+            },
+            {
+                "surah_id": 107,
+                "surah_name": "Al-Ma'un",
+                "verse_id": 3,
+                "text": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ",
+                "translation": "et qui n'encourage point à nourrir le pauvre",
+                "full_ref": "107:3"
+            }
+        ]
+    },
+    {
+        "text": "إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 69,
+                "surah_name": "Al-Haqqah",
+                "verse_id": 40,
+                "text": "إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ",
+                "translation": "que ceci [le Coran] est la parole d'un noble Messager",
+                "full_ref": "69:40"
+            },
+            {
+                "surah_id": 81,
+                "surah_name": "At-Takwir",
+                "verse_id": 19,
+                "text": "إِنَّهُۥ لَقَوۡلُ رَسُولٖ كَرِيمٖ",
+                "translation": "Ceci [le Coran] est la parole d'un noble Messager",
+                "full_ref": "81:19"
+            }
+        ]
+    },
+    {
+        "text": "فَمَن شَآءَ ذَكَرَهُۥ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 74,
+                "surah_name": "Al-Muddaththir",
+                "verse_id": 55,
+                "text": "فَمَن شَآءَ ذَكَرَهُۥ",
+                "translation": "Quiconque veut, qu'il se le rappelle",
+                "full_ref": "74:55"
+            },
+            {
+                "surah_id": 80,
+                "surah_name": "'Abasa",
+                "verse_id": 12,
+                "text": "فَمَن شَآءَ ذَكَرَهُۥ",
+                "translation": "quiconque veut, donc, s'en rappelle",
+                "full_ref": "80:12"
+            }
+        ]
+    },
+    {
+        "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+        "count": 11,
+        "versets": [
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 15,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:15"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 19,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:19"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 24,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:24"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 28,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:28"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 34,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:34"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 37,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:37"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 40,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:40"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 45,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:45"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 47,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:47"
+            },
+            {
+                "surah_id": 77,
+                "surah_name": "Al-Mursalat",
+                "verse_id": 49,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, à ceux qui criaient au mensonge",
+                "full_ref": "77:49"
+            },
+            {
+                "surah_id": 83,
+                "surah_name": "Al-Mutaffifin",
+                "verse_id": 10,
+                "text": "وَيۡلٞ يَوۡمَئِذٖ لِّلۡمُكَذِّبِينَ",
+                "translation": "Malheur, ce jour-là, aux négateurs",
+                "full_ref": "83:10"
+            }
+        ]
+    },
+    {
+        "text": "كِتَٰبٞ مَّرۡقُومٞ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 83,
+                "surah_name": "Al-Mutaffifin",
+                "verse_id": 9,
+                "text": "كِتَٰبٞ مَّرۡقُومٞ",
+                "translation": "Un livre déjà cacheté (achevé)",
+                "full_ref": "83:9"
+            },
+            {
+                "surah_id": 83,
+                "surah_name": "Al-Mutaffifin",
+                "verse_id": 20,
+                "text": "كِتَٰبٞ مَّرۡقُومٞ",
+                "translation": "un livre cacheté",
+                "full_ref": "83:20"
+            }
+        ]
+    },
+    {
+        "text": "عَلَى ٱلۡأَرَآئِكِ يَنظُرُونَ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 83,
+                "surah_name": "Al-Mutaffifin",
+                "verse_id": 23,
+                "text": "عَلَى ٱلۡأَرَآئِكِ يَنظُرُونَ",
+                "translation": "sur les divans, ils regardent",
+                "full_ref": "83:23"
+            },
+            {
+                "surah_id": 83,
+                "surah_name": "Al-Mutaffifin",
+                "verse_id": 35,
+                "text": "عَلَى ٱلۡأَرَآئِكِ يَنظُرُونَ",
+                "translation": "sur les divans, ils regardent",
+                "full_ref": "83:35"
+            }
+        ]
+    },
+    {
+        "text": "وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 84,
+                "surah_name": "Al-Inshiqaq",
+                "verse_id": 2,
+                "text": "وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ",
+                "translation": "et obéira à son Seigneur - et fera ce qu'il doit faire",
+                "full_ref": "84:2"
+            },
+            {
+                "surah_id": 84,
+                "surah_name": "Al-Inshiqaq",
+                "verse_id": 5,
+                "text": "وَأَذِنَتۡ لِرَبِّهَا وَحُقَّتۡ",
+                "translation": "et qu'elle obéira à son Seigneur - et fera ce qu'elle doit faire",
+                "full_ref": "84:5"
+            }
+        ]
+    },
+    {
+        "text": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+        "count": 2,
+        "versets": [
+            {
+                "surah_id": 109,
+                "surah_name": "Al-Kafirun",
+                "verse_id": 3,
+                "text": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+                "translation": "Et vous n'êtes pas adorateurs de ce que j'adore",
+                "full_ref": "109:3"
+            },
+            {
+                "surah_id": 109,
+                "surah_name": "Al-Kafirun",
+                "verse_id": 5,
+                "text": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+                "translation": "Et vous n'êtes pas adorateurs de ce que j'adore",
+                "full_ref": "109:5"
+            }
+        ]
+    }
+]
